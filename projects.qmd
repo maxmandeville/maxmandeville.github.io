@@ -32,6 +32,20 @@ Recommendation: add social isolation to the local allocation formula now.
 :::
 :::
 
+## Cocktail cards {#sec-cocktail-cards .project}
+
+::: {.shot}
+![](images/cocktail-cards.png){.phone fig-alt="Cocktail collection app showing a search box and a list of drinks"}
+:::
+
+::: {.body}
+[Personal project]{.tag}
+
+Handwritten recipe cards and clipped recipes, turned into a phone-friendly collection of 130 drinks you can search by name, ingredient or bar. Built with Python and published with GitHub Pages.
+
+[View the code on GitHub](https://github.com/maxmandeville/cocktail-cards)
+:::
+
 ## The enrollment cliff {#sec-enrollment-cliff .project}
 
 ::: {.body}
