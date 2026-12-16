@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -78,9 +79,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Projects – Max Mandeville">
+<meta property="og:image" content="https://maxmandeville.github.io/images/headshot.jpg">
+<meta property="og:site_name" content="Max Mandeville">
+<meta property="og:image:height" content="1500">
+<meta property="og:image:width" content="1200">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -104,6 +110,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./experience.html"> 
 <span class="menu-text">Experience</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./events.html"> 
+<span class="menu-text">Events</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -125,12 +135,10 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar" tabindex="-1">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -151,247 +159,57 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="section-label">
-<p>01 / DATA &amp; APPLIED RESEARCH</p>
+<section id="projects" class="level1">
+<h1>Projects</h1>
+<section id="sec-minimum-wage" class="level2 project">
+<h2 class="project" data-anchor-id="sec-minimum-wage">Minimum wage</h2>
+<div class="shot">
+<p><img src="images/minimum-wage.gif" class="img-fluid" alt="Animated chart of minimum wage changes over time"></p>
 </div>
-<section id="exploring-data-institutions-and-public-policy." class="level1">
-<h1>Exploring data, institutions, and public policy.</h1>
-<p>A collection of academic and professional projects examining how data can help explain complex systems, inform policy, and improve institutional decision-making.</p>
-<hr>
-<div class="section-label">
-02 / SELECTED PROJECTS
-</div>
-<section id="sec-minimum-wage" class="level2">
-<h2 class="anchored" data-anchor-id="sec-minimum-wage">01 — Minimum Wage: Policy and Labor Market Analysis</h2>
-<p><span class="project-status">COMPLETE</span></p>
-<section id="overview" class="level3">
-<h3 class="anchored" data-anchor-id="overview">Overview</h3>
-<p>A data visualization portfolio examining whether state and local minimum wages rise to compensate for a stagnant federal minimum of $7.25, and whether they keep pace with inflation and the cost of essentials. The analysis covers 1990 to the present across all 50 states, with a locality zoom on California, Seattle, Chicago, and Denver, and draws on policy diffusion theory to explain how wage floors spread across jurisdictions.</p>
-<p>Developed as an advanced-track (5840) portfolio for a data visualization course, written for congressional committee staff (Senate HELP and House Education and Workforce).</p>
-</section>
-<section id="research-questions" class="level3">
-<h3 class="anchored" data-anchor-id="research-questions">Research questions</h3>
-<ul>
-<li>Have more states and localities set wage floors above the federal minimum over time, especially after 2009?</li>
-<li>Does adoption of higher minimums cluster in space and time, as policy diffusion theory predicts?</li>
-<li>Do state minimums above the federal floor hold their real (inflation-adjusted) value while the federal minimum erodes?</li>
-<li>Where states set no minimum of their own, how exposed are workers, and where does federal action matter most?</li>
-</ul>
-</section>
-<section id="data-and-methodology" class="level3">
-<h3 class="anchored" data-anchor-id="data-and-methodology">Data and methodology</h3>
-<ul>
-<li><strong>Sources:</strong> U.S. Department of Labor Wage and Hour Division minimum wage history, FRED, Bureau of Labor Statistics CPI and OEWS, and the UC Berkeley Labor Center local minimum wage inventory.</li>
-<li><strong>Methods:</strong> Data cleaning and harmonization in Python, CPI adjustment to real dollars, longitudinal state and locality comparisons, and a “bite” measure (minimum wage as a share of the state median wage, OEWS from 2001).</li>
-<li><strong>Evaluation of reform designs:</strong> Flat federal floors of $15, $17, $20, and $25 compared using OEWS-based counts of jobs raised.</li>
-</ul>
-</section>
-<section id="recommendation" class="level3">
-<h3 class="anchored" data-anchor-id="recommendation">Recommendation</h3>
-<div class="callout callout-style-simple callout-note">
-<div class="callout-body d-flex">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-body-container">
-<p>Phase the federal minimum wage up to $17, then index it to wages.</p>
-</div>
+<div class="body">
+<p><span class="tag">Complete</span></p>
+<p>Do state and local minimum wages make up for a federal floor stuck at $7.25? I compared all 50 states from 1990 on, using Labor Department, BLS and FRED data in Python.</p>
+<div class="result">
+<p>Recommendation: phase the federal minimum up to $17, then index it to wages.</p>
 </div>
 </div>
 </section>
-<section id="deliverables" class="level3">
-<h3 class="anchored" data-anchor-id="deliverables">Deliverables</h3>
-<ul>
-<li>Policy memo and slide deck (APA-cited)</li>
-<li>Analysis notebook with 20+ visualizations, including a zoomable choropleth, nominal vs.&nbsp;real wage trends, and wage vs.&nbsp;cost-of-essentials comparisons</li>
-<li><a href="https://example.com/replace-me">Interactive data-story web page</a>: scroll-driven narrative with a state picker, policy-design switch, and hover details</li>
-<li><a href="https://example.com/replace-me">Code and README on GitHub</a></li>
-</ul>
-<hr>
-</section>
-</section>
-<section id="sec-oaa-nutrition" class="level2">
-<h2 class="anchored" data-anchor-id="sec-oaa-nutrition">02 — Older Americans Act: Senior Nutrition Funding</h2>
-<p><span class="project-status">COMPLETE</span></p>
-<section id="overview-1" class="level3">
-<h3 class="anchored" data-anchor-id="overview-1">Overview</h3>
-<p>A policy analysis of how Tompkins County’s Office for the Aging allocates federal Older Americans Act Title III-C nutrition funding between congregate meal sites and home-delivered meals, and whether that allocation should be revised to better address social isolation among older adults.</p>
-<p>Developed for the MS in Data Science for Public Policy, the project culminates in a policy report addressed to New York State legislators (Sen.&nbsp;Lea Webb and Asm. Anna Kelles). It argues that action should not wait for federal OAA reauthorization.</p>
-</section>
-<section id="research-questions-1" class="level3">
-<h3 class="anchored" data-anchor-id="research-questions-1">Research questions</h3>
-<ul>
-<li>How is Title III-C funding currently split between congregate meals and home-delivered meals in Tompkins County?</li>
-<li>What factors does the current allocation formula take into account?</li>
-<li>Does the formula adequately reflect social isolation as a dimension of need?</li>
-<li>How could the allocation be revised to better serve isolated older adults, and what can state and local officials do now, without waiting for reauthorization?</li>
-</ul>
-</section>
-<section id="data-and-methodology-1" class="level3">
-<h3 class="anchored" data-anchor-id="data-and-methodology-1">Data and methodology</h3>
-<ul>
-<li><strong>Policy research:</strong> Review of Older Americans Act provisions, New York State and county program materials, and the allocation process in Tompkins County.</li>
-<li><strong>Stakeholder analysis:</strong> Fact sheet and power map identifying the actors and interests shaping senior nutrition funding, informed by input from local service providers.</li>
-<li><strong>Theory:</strong> Social Construction of Target Populations, with a sociological lens, applied to explain how older adults are framed in policy and how that shapes funding.</li>
-</ul>
-</section>
-<section id="recommendation-1" class="level3">
-<h3 class="anchored" data-anchor-id="recommendation-1">Recommendation</h3>
-<div class="callout callout-style-simple callout-note">
-<div class="callout-body d-flex">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-body-container">
-<p>Revise the local allocation formula to account for social isolation, and pursue this now rather than waiting for OAA reauthorization.</p>
-</div>
+<section id="sec-oaa-nutrition" class="level2 project">
+<h2 class="project" data-anchor-id="sec-oaa-nutrition">Senior nutrition funding</h2>
+<div class="body">
+<p><span class="tag">Complete</span></p>
+<p>How should Tompkins County split Older Americans Act meal funding between group sites and home delivery? A policy report for New York State legislators.</p>
+<div class="result">
+<p>Recommendation: add social isolation to the local allocation formula now.</p>
 </div>
 </div>
 </section>
-<section id="deliverables-1" class="level3">
-<h3 class="anchored" data-anchor-id="deliverables-1">Deliverables</h3>
-<ul>
-<li>Policy topic memo</li>
-<li>Fact sheet and power map</li>
-<li>Applied policy theory memo</li>
-<li>Class presentation</li>
-<li>Final policy report addressed to state legislators</li>
-</ul>
-<hr>
-</section>
-</section>
-<section id="sec-enrollment-cliff" class="level2">
-<h2 class="anchored" data-anchor-id="sec-enrollment-cliff">03 — The Enrollment Cliff: Financial Health in Higher Education</h2>
-<p><span class="project-status">EXPLORATORY</span></p>
-<section id="overview-2" class="level3">
-<h3 class="anchored" data-anchor-id="overview-2">Overview</h3>
-<p>An analysis of the “enrollment cliff” in U.S. higher education, focused on private nonprofit and for-profit institutions. The project asks how institutions’ financial health relates to their enrollment trends and selectivity as the pool of traditional-age students shrinks.</p>
-<p>Developed as the final project for a data science course in public policy (PUBPOL 5799).</p>
-</section>
-<section id="research-questions-2" class="level3">
-<h3 class="anchored" data-anchor-id="research-questions-2">Research questions</h3>
-<ul>
-<li>How has enrollment changed across private nonprofit and for-profit institutions?</li>
-<li>How does financial health, measured by Federal Student Aid Financial Responsibility Composite Scores, relate to enrollment change?</li>
-<li>How do selectivity (acceptance rate) and Carnegie Classification differ across institutions with stronger and weaker financial scores?</li>
-</ul>
-</section>
-<section id="data-and-methodology-2" class="level3">
-<h3 class="anchored" data-anchor-id="data-and-methodology-2">Data and methodology</h3>
-<ul>
-<li><strong>Sources:</strong> Integrated Postsecondary Education Data System (IPEDS) and Federal Student Aid Financial Responsibility Composite Scores.</li>
-<li><strong>Joining:</strong> IPEDS and composite score data linked through the OPEID–UNITID crosswalk.</li>
-<li><strong>Selectivity variables:</strong> Acceptance rate and Carnegie Classification.</li>
-<li><strong>Tools:</strong> Python, pandas, and JupyterLab, with data extraction, cleaning, joining, exploratory analysis, and visualization.</li>
-</ul>
-</section>
-<section id="deliverables-2" class="level3">
-<h3 class="anchored" data-anchor-id="deliverables-2">Deliverables</h3>
-<ul>
-<li>Joined institution-level dataset</li>
-<li>Longitudinal enrollment visualizations</li>
-<li>Exploratory analysis of financial health, enrollment, and selectivity</li>
-</ul>
-<hr>
-</section>
-</section>
-<section id="sec-event-systems" class="level2">
-<h2 class="anchored" data-anchor-id="sec-event-systems">04 — Event Management and Registration Systems at Cornell</h2>
-<p><span class="project-status">PROFESSIONAL PROJECT</span></p>
-<section id="overview-3" class="level3">
-<h3 class="anchored" data-anchor-id="overview-3">Overview</h3>
-<p>An applied examination of how enterprise event management systems support the operational and administrative needs of a large university.</p>
-<p>Drawing on professional experience at Cornell University, the project examines how event registration, payment processing, financial operations, reporting, and the wider institutional technology environment fit together.</p>
-</section>
-<section id="areas-of-exploration" class="level3">
-<h3 class="anchored" data-anchor-id="areas-of-exploration">Areas of exploration</h3>
-<ul>
-<li>How registration systems support complex event portfolios</li>
-<li>The relationship between registration, payments, and financial reconciliation</li>
-<li>Integration between event platforms and other institutional systems</li>
-<li>The role of technology in improving operational consistency and service delivery</li>
-<li>How event data can support budgeting, forecasting, and institutional reporting</li>
-</ul>
-</section>
-<section id="methodology" class="level3">
-<h3 class="anchored" data-anchor-id="methodology">Methodology</h3>
-<p>The project takes an applied systems and operations perspective, considering workflows, data structures, platform capabilities, and institutional requirements.</p>
-<p>It focuses on generalizable practices and system design rather than confidential university information.</p>
-</section>
-<section id="deliverables-3" class="level3">
-<h3 class="anchored" data-anchor-id="deliverables-3">Deliverables</h3>
-<ul>
-<li>Enterprise systems case study</li>
-<li>Event registration and payment workflow analysis</li>
-<li>Process maps and systems architecture concepts</li>
-<li>Reflections on enterprise technology implementation in higher education</li>
-</ul>
-<hr>
-</section>
-</section>
-<section id="sec-data-governance" class="level2">
-<h2 class="anchored" data-anchor-id="sec-data-governance">05 — Data Governance at Cornell</h2>
-<p><span class="project-status">PROFESSIONAL / ONGOING</span></p>
-<section id="overview-4" class="level3">
-<h3 class="anchored" data-anchor-id="overview-4">Overview</h3>
-<p>An applied look at institutional data governance in higher education, grounded in my work on data stewardship within Cornell’s Student and Campus Life division, where I co-chair the Data Stewardship Group and serve on the Assessment Advisory Board.</p>
-<p>The project considers how institutions establish shared definitions, clarify data ownership, support stewardship, and build governance practices that make institutional data more reliable and useful.</p>
-</section>
-<section id="research-questions-3" class="level3">
-<h3 class="anchored" data-anchor-id="research-questions-3">Research questions</h3>
-<ul>
-<li>How do institutions establish consistent definitions for shared data?</li>
-<li>What responsibilities should data stewards and business owners have?</li>
-<li>How can data governance improve reporting and institutional decision-making?</li>
-<li>What organizational structures connect operational data with institutional strategy?</li>
-<li>How can well-governed data support business intelligence and emerging AI applications?</li>
-</ul>
-</section>
-<section id="areas-of-exploration-1" class="level3">
-<h3 class="anchored" data-anchor-id="areas-of-exploration-1">Areas of exploration</h3>
-<ul>
-<li>Data stewardship and accountability</li>
-<li>Business glossaries and shared definitions</li>
-<li>Institutional data ownership</li>
-<li>Data quality and consistency</li>
-<li>Reporting, business intelligence, and analytics</li>
-<li>Data governance as a foundation for responsible AI</li>
-</ul>
-</section>
-<section id="deliverables-4" class="level3">
-<h3 class="anchored" data-anchor-id="deliverables-4">Deliverables</h3>
-<ul>
-<li>Institutional data governance framework</li>
-<li>Business glossary and data stewardship concepts</li>
-<li>Data governance process documentation</li>
-<li>Applied case study on governance in higher education</li>
-</ul>
-<hr>
-<div class="section-label">
-<p>03 / TOOLS &amp; METHODS</p>
+<section id="sec-enrollment-cliff" class="level2 project">
+<h2 class="project" data-anchor-id="sec-enrollment-cliff">The enrollment cliff</h2>
+<div class="body">
+<p><span class="tag">Exploratory</span></p>
+<p>How does financial health relate to enrollment and selectivity at private colleges? I joined IPEDS data to Federal Student Aid composite scores with pandas.</p>
 </div>
 </section>
-</section>
-<section id="analytical-toolkit" class="level2">
-<h2 class="anchored" data-anchor-id="analytical-toolkit">Analytical toolkit</h2>
-<p>My work combines quantitative, technical, and applied institutional skills, developed through professional practice and graduate study in data science for public policy at Cornell.</p>
-<p><strong>Data and programming:</strong> Python (pandas, geopandas), JupyterLab, Quarto, Excel</p>
-<p><strong>Analysis:</strong> Data cleaning and integration, exploratory data analysis, statistical analysis, longitudinal comparisons, geospatial analysis</p>
-<p><strong>Visualization:</strong> Data visualization, mapping, and analytical communication for policy and institutional audiences</p>
-<p><strong>Institutional systems:</strong> Enterprise platforms, registration and payment workflows, project management, and operational reporting</p>
-<p><strong>Research:</strong> Government datasets, policy analysis, institutional research, and data governance</p>
-<hr>
-<div class="section-label">
-<p>04 / CONNECT</p>
+<section id="sec-event-systems" class="level2 project">
+<h2 class="project" data-anchor-id="sec-event-systems">Event and registration systems</h2>
+<div class="body">
+<p><span class="tag">Professional project</span></p>
+<p>How registration, payments, reconciliation and reporting fit together across a large university event portfolio. Focused on general practice, not confidential information.</p>
 </div>
-<p>Interested in a project or a conversation about data, institutional operations, or public policy?</p>
-<p><a href="mailto:max.mandeville@cornell.edu">Email</a> · <a href="https://www.linkedin.com/in/maxmandeville/">LinkedIn</a> · <a href="https://github.com/maxmandeville">GitHub</a></p>
+</section>
+<section id="sec-data-governance" class="level2 project">
+<h2 class="project" data-anchor-id="sec-data-governance">Data governance</h2>
+<div class="body">
+<p><span class="tag">Ongoing</span></p>
+<p>Shared definitions, clear ownership and stewardship for reliable institutional data. Grounded in my work co-chairing the Student and Campus Life Data Stewardship Group at Cornell.</p>
+</div>
 
 
 </section>
 </section>
 
-</main> <!-- /main -->
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -465,7 +283,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/maxmandeville\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -872,14 +690,14 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
-    <div class="nav-footer-center">
 <p>© 2026 Max Mandeville</p>
-</div>
-    <div class="nav-footer-right">
+</div>   
+    <div class="nav-footer-center">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p><a href="./privacy.html">Privacy</a> | <a href="./terms.html">Terms</a></p>
+</div>
   </div>
 </footer>
 

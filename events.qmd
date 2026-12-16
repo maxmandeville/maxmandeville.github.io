@@ -1,29 +1,146 @@
 ---
-title: "Event Portfolio"
+title: "Events"
 ---
 
-<div class="section-label">
-01 / EVENT PORTFOLIO
-</div>
+# Events
 
-# Bringing complex events to life.
+::: {.lead}
+Hospitality turns basic needs into comfort, connection and expression.
+:::
 
-A selection of conferences, university programs, and special events, highlighting the planning, coordination, and operational work behind successful experiences.
+## Weddings at Cornell {#weddings .event}
 
-<hr>
+::: {.about}
+[Program design]{.tag}
 
-<div class="section-label">
-02 / SELECTED EVENTS
-</div>
+I built a wedding inquiry process with time slot selection, so couples can confirm the chapel and pay a deposit early.
 
-## Coming soon.
+As I told *Cornellians*, "for us it’s just another day at work," but for couples it is one of the most important days of their lives.
 
-This portfolio will feature selected event projects, with an emphasis on event strategy, operational planning, campus partnerships, logistics, and execution.
+::: {.result}
+More than $100,000 in new annual revenue.
+:::
 
-<hr>
+[Read the story in Cornellians](https://alumni.cornell.edu/cornellians/wed-red/){.btn}
+:::
 
-<div class="section-label">
-03 / CONNECT
-</div>
+:::: {.photos}
+::: {style="flex:0.80;max-width:432px"}
+![](images/wedding.jpg){fig-alt="Ceremony aisle overlooking the hills"}
+:::
+::: {style="flex:1.60;max-width:864px"}
+![](images/reception.jpg){fig-alt="Reception tables with white flowers"}
+:::
+::::
 
-[Email](mailto:max.mandeville@cornell.edu) · [LinkedIn](https://www.linkedin.com/in/maxmandeville/) · [GitHub](https://github.com/maxmandeville)
+## Argos Pride Party {#pride .event}
+
+::: {.about}
+I got this party off the ground, including vendors. It became a recurring event; I am no longer involved.
+:::
+
+:::: {.photos}
+::: {style="flex:1.19;max-width:642px"}
+![](images/pride.jpg){fig-alt="DJ playing to a full dance floor"}
+:::
+::: {style="flex:1.00;max-width:540px"}
+![](images/pride-conduct.jpg){fig-alt="Guest conduct poster"}
+:::
+::::
+
+## Flowers After Hours {#flowers .event}
+
+::: {.about}
+Beverage and front of house lead for a Cornell Catering garden fundraiser, with cocktails built around Cornell Botanic Gardens ingredients.
+:::
+
+:::: {.photos}
+::: {style="flex:1.50;max-width:810px"}
+![](images/flowers.jpg){fig-alt="Guests laughing over cocktails"}
+:::
+::::
+
+## Science Olympiad National Tournament {#olympiad .event}
+
+::: {.about}
+Directed the keynote and awards ceremony for 5,000+ attendees.
+:::
+
+:::: {.photos}
+::: {style="flex:1.63;max-width:880px"}
+![](images/olympiad.jpg){fig-alt="Full field house under stage lighting"}
+:::
+::::
+
+## University Dining Conference {#dining .event}
+
+::: {.about}
+A conference program spanning a teaching kitchen session, a panel discussion and a shared meal.
+:::
+
+:::: {.photos}
+::: {style="flex:3.03;max-width:1636px"}
+![](images/dining-kitchen.jpg){fig-alt="Chef leading a kitchen session"}
+:::
+::::
+
+:::: {.photos}
+::: {style="flex:2.27;max-width:1225px"}
+![](images/dining-panel.jpg){fig-alt="Panel on stage"}
+:::
+::: {style="flex:1.01;max-width:545px"}
+![](images/dining.jpg){fig-alt="Shared dishes on a long table"}
+:::
+::::
+
+## Cornell Law School Reunion {#reunion .event}
+
+::: {.about}
+A travel themed reunion meal with passport programs at each seat.
+:::
+
+:::: {.photos}
+::: {style="flex:1.47;max-width:793px"}
+![](images/reunion.jpg){fig-alt="Reunion table with passport programs"}
+:::
+::::
+
+## Cider Pairing Dinner {#cider .event}
+
+::: {.about}
+A seasonal menu paired with local ciders.
+:::
+
+:::: {.photos}
+::: {style="flex:1.51;max-width:815px"}
+![](images/cider.jpg){fig-alt="Candlelit long table set for dinner"}
+:::
+::::
+
+## University Career Fairs {#career .event}
+
+::: {.about}
+Employers and students meeting at scale.
+:::
+
+:::: {.photos}
+::: {style="flex:2.20;max-width:1188px"}
+![](images/career.jpg){fig-alt="Career fair floor with rows of booths"}
+:::
+::::
+
+## Private Graduation Party {#grad .event}
+
+::: {.about}
+Dessert, bar and decor for a private celebration.
+:::
+
+:::: {.photos}
+::: {style="flex:0.75;max-width:405px"}
+![](images/grad.jpg){fig-alt="Dessert table with lit 2022 numerals"}
+:::
+::: {style="flex:0.75;max-width:405px"}
+![](images/grad-lounge.jpg){fig-alt="Lounge with balloon wall"}
+:::
+::::
+

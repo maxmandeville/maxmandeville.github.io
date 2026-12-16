@@ -1,0 +1,13 @@
+---
+title: "Privacy"
+---
+
+# Privacy
+
+Last updated December 15, 2026.
+
+This is a personal website. It has no forms or accounts, and I have not added analytics or advertising trackers.
+
+GitHub Pages hosts the site and may log visitor IP addresses. Fonts load from Google Fonts, so Google receives your IP address when the page loads. Links to other sites follow their own policies.
+
+If you email me, I use your message only to reply. Questions: [max.mandeville@cornell.edu](mailto:max.mandeville@cornell.edu).

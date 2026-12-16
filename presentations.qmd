@@ -2,28 +2,17 @@
 title: "Presentations"
 ---
 
-<div class="section-label">
-01 / PRESENTATIONS & RESEARCH
-</div>
 
 # Communicating ideas through research and analysis.
 
 A collection of academic and professional presentations exploring data science, public policy, higher education, institutional operations, and organizational effectiveness.
 
-<hr>
 
-<div class="section-label">
-02 / SELECTED PRESENTATIONS
-</div>
 
 ## Coming soon.
 
 This collection will feature academic research, policy briefings, conference presentations, and other work focused on translating complex ideas and analysis into clear, accessible communication.
 
-<hr>
 
-<div class="section-label">
-03 / CONNECT
-</div>
 
 [Email](mailto:max.mandeville@cornell.edu) · [LinkedIn](https://www.linkedin.com/in/maxmandeville/) · [GitHub](https://github.com/maxmandeville)

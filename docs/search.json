@@ -1,135 +1,149 @@
 [
   {
-    "objectID": "presentations.html",
-    "href": "presentations.html",
-    "title": "Presentations",
-    "section": "",
-    "text": "01 / PRESENTATIONS & RESEARCH"
-  },
-  {
     "objectID": "presentations.html#coming-soon.",
     "href": "presentations.html#coming-soon.",
     "title": "Presentations",
     "section": "Coming soon.",
-    "text": "Coming soon.\nThis collection will feature academic research, policy briefings, conference presentations, and other work focused on translating complex ideas and analysis into clear, accessible communication.\n\n\n03 / CONNECT\n\nEmail · LinkedIn · GitHub"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Better Systems: Operations, Data & Policy",
-    "section": "",
-    "text": "01 / PROFESSIONAL PROFILE\n\n\n\n\nI work at the intersection of institutional operations, technology, and data-driven decision-making.\nCurrently pursuing an M.S. in Data Science for Public Policy at Cornell University’s Brooks School of Public Policy."
-  },
-  {
-    "objectID": "index.html#professional-experience-meets-analytical-inquiry.",
-    "href": "index.html#professional-experience-meets-analytical-inquiry.",
-    "title": "Better Systems: Operations, Data & Policy",
-    "section": "Professional experience meets analytical inquiry.",
-    "text": "Professional experience meets analytical inquiry.\nMy professional experience is rooted in higher education administration, where I work across event operations, enterprise systems, student experience, and institutional initiatives.\nAlongside my professional work, I am developing applied skills in data science, statistical analysis, and machine learning. My interests include institutional research, data governance, public policy, and the ways technology shapes organizational behavior and decision-making.\n\n\n03 / SELECTED WORK"
-  },
-  {
-    "objectID": "index.html#areas-of-work.",
-    "href": "index.html#areas-of-work.",
-    "title": "Better Systems: Operations, Data & Policy",
-    "section": "Areas of work.",
-    "text": "Areas of work.\nA collection of academic, analytical, and professional work spanning data, institutional operations, and event leadership.\n\n\nData & Statistical Analysis\nGovernment and institutional datasets, statistical modeling, data visualization, and enterprise data governance.\nExplore projects →\n\n\nInstitutional Operations\nEnterprise systems, operational strategy, process improvement, project management, and organizational effectiveness.\nExplore experience →\n\n\nEvent Portfolio\nSelected conferences, university programs, and special events, highlighting the planning, coordination, and operational delivery behind them.\nExplore event portfolio →\n\n\nPresentations\nAcademic and professional presentations, conference contributions, policy briefings, and research communication.\nExplore presentations →\n\n\n\n\n04 / CONTACT"
-  },
-  {
-    "objectID": "index.html#get-in-touch.",
-    "href": "index.html#get-in-touch.",
-    "title": "Better Systems: Operations, Data & Policy",
-    "section": "Get in touch.",
-    "text": "Get in touch.\nFor professional inquiries, collaboration, or conversation.\nEmail · LinkedIn · GitHub"
-  },
-  {
-    "objectID": "events.html",
-    "href": "events.html",
-    "title": "Event Portfolio",
-    "section": "",
-    "text": "01 / EVENT PORTFOLIO"
-  },
-  {
-    "objectID": "events.html#coming-soon.",
-    "href": "events.html#coming-soon.",
-    "title": "Event Portfolio",
-    "section": "Coming soon.",
-    "text": "Coming soon.\nThis portfolio will feature selected event projects, with an emphasis on event strategy, operational planning, campus partnerships, logistics, and execution.\n\n\n03 / CONNECT\n\nEmail · LinkedIn · GitHub"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "01 / DATA & APPLIED RESEARCH"
-  },
-  {
-    "objectID": "projects.html#sec-minimum-wage",
-    "href": "projects.html#sec-minimum-wage",
-    "title": "Projects",
-    "section": "01 — Minimum Wage: Policy and Labor Market Analysis",
-    "text": "01 — Minimum Wage: Policy and Labor Market Analysis\nCOMPLETE\n\nOverview\nA data visualization portfolio examining whether state and local minimum wages rise to compensate for a stagnant federal minimum of $7.25, and whether they keep pace with inflation and the cost of essentials. The analysis covers 1990 to the present across all 50 states, with a locality zoom on California, Seattle, Chicago, and Denver, and draws on policy diffusion theory to explain how wage floors spread across jurisdictions.\nDeveloped as an advanced-track (5840) portfolio for a data visualization course, written for congressional committee staff (Senate HELP and House Education and Workforce).\n\n\nResearch questions\n\nHave more states and localities set wage floors above the federal minimum over time, especially after 2009?\nDoes adoption of higher minimums cluster in space and time, as policy diffusion theory predicts?\nDo state minimums above the federal floor hold their real (inflation-adjusted) value while the federal minimum erodes?\nWhere states set no minimum of their own, how exposed are workers, and where does federal action matter most?\n\n\n\nData and methodology\n\nSources: U.S. Department of Labor Wage and Hour Division minimum wage history, FRED, Bureau of Labor Statistics CPI and OEWS, and the UC Berkeley Labor Center local minimum wage inventory.\nMethods: Data cleaning and harmonization in Python, CPI adjustment to real dollars, longitudinal state and locality comparisons, and a “bite” measure (minimum wage as a share of the state median wage, OEWS from 2001).\nEvaluation of reform designs: Flat federal floors of $15, $17, $20, and $25 compared using OEWS-based counts of jobs raised.\n\n\n\nRecommendation\n\n\n\n\n\n\nPhase the federal minimum wage up to $17, then index it to wages.\n\n\n\n\n\nDeliverables\n\nPolicy memo and slide deck (APA-cited)\nAnalysis notebook with 20+ visualizations, including a zoomable choropleth, nominal vs. real wage trends, and wage vs. cost-of-essentials comparisons\nInteractive data-story web page: scroll-driven narrative with a state picker, policy-design switch, and hover details\nCode and README on GitHub"
-  },
-  {
-    "objectID": "projects.html#sec-oaa-nutrition",
-    "href": "projects.html#sec-oaa-nutrition",
-    "title": "Projects",
-    "section": "02 — Older Americans Act: Senior Nutrition Funding",
-    "text": "02 — Older Americans Act: Senior Nutrition Funding\nCOMPLETE\n\nOverview\nA policy analysis of how Tompkins County’s Office for the Aging allocates federal Older Americans Act Title III-C nutrition funding between congregate meal sites and home-delivered meals, and whether that allocation should be revised to better address social isolation among older adults.\nDeveloped for the MS in Data Science for Public Policy, the project culminates in a policy report addressed to New York State legislators (Sen. Lea Webb and Asm. Anna Kelles). It argues that action should not wait for federal OAA reauthorization.\n\n\nResearch questions\n\nHow is Title III-C funding currently split between congregate meals and home-delivered meals in Tompkins County?\nWhat factors does the current allocation formula take into account?\nDoes the formula adequately reflect social isolation as a dimension of need?\nHow could the allocation be revised to better serve isolated older adults, and what can state and local officials do now, without waiting for reauthorization?\n\n\n\nData and methodology\n\nPolicy research: Review of Older Americans Act provisions, New York State and county program materials, and the allocation process in Tompkins County.\nStakeholder analysis: Fact sheet and power map identifying the actors and interests shaping senior nutrition funding, informed by input from local service providers.\nTheory: Social Construction of Target Populations, with a sociological lens, applied to explain how older adults are framed in policy and how that shapes funding.\n\n\n\nRecommendation\n\n\n\n\n\n\nRevise the local allocation formula to account for social isolation, and pursue this now rather than waiting for OAA reauthorization.\n\n\n\n\n\nDeliverables\n\nPolicy topic memo\nFact sheet and power map\nApplied policy theory memo\nClass presentation\nFinal policy report addressed to state legislators"
-  },
-  {
-    "objectID": "projects.html#sec-enrollment-cliff",
-    "href": "projects.html#sec-enrollment-cliff",
-    "title": "Projects",
-    "section": "03 — The Enrollment Cliff: Financial Health in Higher Education",
-    "text": "03 — The Enrollment Cliff: Financial Health in Higher Education\nEXPLORATORY\n\nOverview\nAn analysis of the “enrollment cliff” in U.S. higher education, focused on private nonprofit and for-profit institutions. The project asks how institutions’ financial health relates to their enrollment trends and selectivity as the pool of traditional-age students shrinks.\nDeveloped as the final project for a data science course in public policy (PUBPOL 5799).\n\n\nResearch questions\n\nHow has enrollment changed across private nonprofit and for-profit institutions?\nHow does financial health, measured by Federal Student Aid Financial Responsibility Composite Scores, relate to enrollment change?\nHow do selectivity (acceptance rate) and Carnegie Classification differ across institutions with stronger and weaker financial scores?\n\n\n\nData and methodology\n\nSources: Integrated Postsecondary Education Data System (IPEDS) and Federal Student Aid Financial Responsibility Composite Scores.\nJoining: IPEDS and composite score data linked through the OPEID–UNITID crosswalk.\nSelectivity variables: Acceptance rate and Carnegie Classification.\nTools: Python, pandas, and JupyterLab, with data extraction, cleaning, joining, exploratory analysis, and visualization.\n\n\n\nDeliverables\n\nJoined institution-level dataset\nLongitudinal enrollment visualizations\nExploratory analysis of financial health, enrollment, and selectivity"
-  },
-  {
-    "objectID": "projects.html#sec-event-systems",
-    "href": "projects.html#sec-event-systems",
-    "title": "Projects",
-    "section": "04 — Event Management and Registration Systems at Cornell",
-    "text": "04 — Event Management and Registration Systems at Cornell\nPROFESSIONAL PROJECT\n\nOverview\nAn applied examination of how enterprise event management systems support the operational and administrative needs of a large university.\nDrawing on professional experience at Cornell University, the project examines how event registration, payment processing, financial operations, reporting, and the wider institutional technology environment fit together.\n\n\nAreas of exploration\n\nHow registration systems support complex event portfolios\nThe relationship between registration, payments, and financial reconciliation\nIntegration between event platforms and other institutional systems\nThe role of technology in improving operational consistency and service delivery\nHow event data can support budgeting, forecasting, and institutional reporting\n\n\n\nMethodology\nThe project takes an applied systems and operations perspective, considering workflows, data structures, platform capabilities, and institutional requirements.\nIt focuses on generalizable practices and system design rather than confidential university information.\n\n\nDeliverables\n\nEnterprise systems case study\nEvent registration and payment workflow analysis\nProcess maps and systems architecture concepts\nReflections on enterprise technology implementation in higher education"
-  },
-  {
-    "objectID": "projects.html#sec-data-governance",
-    "href": "projects.html#sec-data-governance",
-    "title": "Projects",
-    "section": "05 — Data Governance at Cornell",
-    "text": "05 — Data Governance at Cornell\nPROFESSIONAL / ONGOING\n\nOverview\nAn applied look at institutional data governance in higher education, grounded in my work on data stewardship within Cornell’s Student and Campus Life division, where I co-chair the Data Stewardship Group and serve on the Assessment Advisory Board.\nThe project considers how institutions establish shared definitions, clarify data ownership, support stewardship, and build governance practices that make institutional data more reliable and useful.\n\n\nResearch questions\n\nHow do institutions establish consistent definitions for shared data?\nWhat responsibilities should data stewards and business owners have?\nHow can data governance improve reporting and institutional decision-making?\nWhat organizational structures connect operational data with institutional strategy?\nHow can well-governed data support business intelligence and emerging AI applications?\n\n\n\nAreas of exploration\n\nData stewardship and accountability\nBusiness glossaries and shared definitions\nInstitutional data ownership\nData quality and consistency\nReporting, business intelligence, and analytics\nData governance as a foundation for responsible AI\n\n\n\nDeliverables\n\nInstitutional data governance framework\nBusiness glossary and data stewardship concepts\nData governance process documentation\nApplied case study on governance in higher education\n\n\n\n03 / TOOLS & METHODS"
-  },
-  {
-    "objectID": "projects.html#analytical-toolkit",
-    "href": "projects.html#analytical-toolkit",
-    "title": "Projects",
-    "section": "Analytical toolkit",
-    "text": "Analytical toolkit\nMy work combines quantitative, technical, and applied institutional skills, developed through professional practice and graduate study in data science for public policy at Cornell.\nData and programming: Python (pandas, geopandas), JupyterLab, Quarto, Excel\nAnalysis: Data cleaning and integration, exploratory data analysis, statistical analysis, longitudinal comparisons, geospatial analysis\nVisualization: Data visualization, mapping, and analytical communication for policy and institutional audiences\nInstitutional systems: Enterprise platforms, registration and payment workflows, project management, and operational reporting\nResearch: Government datasets, policy analysis, institutional research, and data governance\n\n\n04 / CONNECT\n\nInterested in a project or a conversation about data, institutional operations, or public policy?\nEmail · LinkedIn · GitHub"
-  },
-  {
-    "objectID": "experience.html",
-    "href": "experience.html",
-    "title": "Experience",
-    "section": "",
-    "text": "01 / PROFESSIONAL EXPERIENCE"
+    "text": "Coming soon.\nThis collection will feature academic research, policy briefings, conference presentations, and other work focused on translating complex ideas and analysis into clear, accessible communication.\nEmail · LinkedIn · GitHub"
   },
   {
     "objectID": "experience.html#cornell-university",
     "href": "experience.html#cornell-university",
     "title": "Experience",
     "section": "Cornell University",
-    "text": "Cornell University\nSenior Conference and Event Planner\nConference & Event Services · May 2022 – Present\nLead the planning and operational delivery of conferences and special events, balancing client needs, institutional requirements, financial performance, and the coordination of campus resources.\n\nRevenue and operations\n\nLead 25–50 conferences and special events annually, overseeing $4 million in revenue, including contract negotiation, budgeting, and financial reconciliation\nDirected the keynote and awards ceremony for the Science Olympiad National Tournament, managing logistics for 5,000+ attendees\nDeveloped a wedding planning process that opened a new market segment, drove alumni engagement, and generated over $100,000 in new annual revenue\n\n\n\nSystems and process\n\nLed the division-wide implementation of Asana, establishing standardized project management workflows across departments\nDirected the design and deployment of a custom event app for 300+ volunteers, from creation through real-time content updates\nDesigned new inquiry, contracting, and administrative fee systems that improved efficiency and client clarity\n\n\n\nLeadership and cross-unit work\n\nSupervise and mentor a team of 40 student employees; digitized the staff training curriculum, saving 200 staff-hours annually\nCo-chair the Student and Campus Life Data Stewardship Group and serve on the Assessment Advisory Board (Discovery and Accountability subcommittee)\nContribute to division-wide initiatives spanning Housing, Dining, the Cornell Store, and Conference and Event Services\n\nConference and Event Planner\nConference & Event Services · January 2019 – May 2022\nManaged conference and event programs from initial inquiry through final billing, coordinating housing, dining, facilities, technology, staffing, and other campus services.\nEarlier, as Event Manager with Cornell Catering (2014–2018), I managed event operations for up to 2,000 guests and a team of 120 staff.\nPlatforms: Cvent · Asana · StarRez · 25Live · Qualtrics · Workday\n\n\n02 / EDUCATION"
+    "text": "Cornell University\nSenior Conference and Event Planner\nConference & Event Services · May 2022 – Present\nLead the planning and operational delivery of conferences and special events, balancing client needs, institutional requirements, financial performance, and the coordination of campus resources.\n\nRevenue and operations\n\nLead 25–50 conferences and special events annually, overseeing $4 million in revenue, including contract negotiation, budgeting, and financial reconciliation\nDirected the keynote and awards ceremony for the Science Olympiad National Tournament, managing logistics for 5,000+ attendees\nDeveloped a wedding planning process that opened a new market segment, drove alumni engagement, and generated over $100,000 in new annual revenue\n\n\n\nSystems and process\n\nLed the division-wide implementation of Asana, establishing standardized project management workflows across departments\nDirected the design and deployment of a custom event app for 300+ volunteers, from creation through real-time content updates\nDesigned new inquiry, contracting, and administrative fee systems that improved efficiency and client clarity\n\n\n\nLeadership and cross-unit work\n\nSupervise and mentor a team of 40 student employees; digitized the staff training curriculum, saving 200 staff-hours annually\nCo-chair the Student and Campus Life Data Stewardship Group and serve on the Assessment Advisory Board (Discovery and Accountability subcommittee)\nContribute to division-wide initiatives spanning Housing, Dining, the Cornell Store, and Conference and Event Services\n\nConference and Event Planner\nConference & Event Services · January 2019 – May 2022\nManaged conference and event programs from initial inquiry through final billing, coordinating housing, dining, facilities, technology, staffing, and other campus services.\nEarlier, as Event Manager with Cornell Catering (2014–2018), I managed event operations for up to 2,000 guests and a team of 120 staff.\nPlatforms: Cvent · Asana · StarRez · 25Live · Qualtrics · Workday"
   },
   {
     "objectID": "experience.html#cornell-university-1",
     "href": "experience.html#cornell-university-1",
     "title": "Experience",
     "section": "Cornell University",
-    "text": "Cornell University\nMaster of Science, Data Science for Public Policy\nBrooks School of Public Policy · In progress, expected Spring 2028\nBachelor of Arts, Sociology\nCollege of Arts & Sciences\n\n\n03 / PROFESSIONAL AND COMMUNITY ENGAGEMENT"
+    "text": "Cornell University\nMaster of Science, Data Science for Public Policy\nBrooks School of Public Policy · In progress, expected Spring 2028\nRelevant coursework: Data Management and Programming (Python), Data Visualization, Statistics for Public Policy\nBachelor of Arts, Sociology\nCollege of Arts & Sciences"
   },
   {
     "objectID": "experience.html#association-of-collegiate-conference-and-events-directorsinternational-acced-i",
     "href": "experience.html#association-of-collegiate-conference-and-events-directorsinternational-acced-i",
     "title": "Experience",
     "section": "Association of Collegiate Conference and Events Directors–International (ACCED-I)",
-    "text": "Association of Collegiate Conference and Events Directors–International (ACCED-I)\nRegion 5 Director\nContribute to professional engagement and regional leadership within the higher education conference and events community.\nOutside work, I serve as President of the Garrett Mandeville Dutch Reformed Cemetery Board and volunteer at Taste of the Finger Lakes.\n\n\n04 / CONNECT\n\nEmail · LinkedIn · GitHub"
+    "text": "Association of Collegiate Conference and Events Directors–International (ACCED-I)\nRegion 5 Director\nContribute to professional engagement and regional leadership within the higher education conference and events community.\nOutside work, I provide program support for PUBPOL 2700, Pathways to Purpose. I serve as President of the Garrett Mandeville Dutch Reformed Cemetery Board and volunteer at Taste of the Finger Lakes.\nEmail · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "projects.html#sec-minimum-wage",
+    "href": "projects.html#sec-minimum-wage",
+    "title": "Projects",
+    "section": "Minimum wage",
+    "text": "Minimum wage\n\n\n\n\nComplete\nDo state and local minimum wages make up for a federal floor stuck at $7.25? I compared all 50 states from 1990 on, using Labor Department, BLS and FRED data in Python.\n\nRecommendation: phase the federal minimum up to $17, then index it to wages."
+  },
+  {
+    "objectID": "projects.html#sec-oaa-nutrition",
+    "href": "projects.html#sec-oaa-nutrition",
+    "title": "Projects",
+    "section": "Senior nutrition funding",
+    "text": "Senior nutrition funding\n\nComplete\nHow should Tompkins County split Older Americans Act meal funding between group sites and home delivery? A policy report for New York State legislators.\n\nRecommendation: add social isolation to the local allocation formula now."
+  },
+  {
+    "objectID": "projects.html#sec-enrollment-cliff",
+    "href": "projects.html#sec-enrollment-cliff",
+    "title": "Projects",
+    "section": "The enrollment cliff",
+    "text": "The enrollment cliff\n\nExploratory\nHow does financial health relate to enrollment and selectivity at private colleges? I joined IPEDS data to Federal Student Aid composite scores with pandas."
+  },
+  {
+    "objectID": "projects.html#sec-event-systems",
+    "href": "projects.html#sec-event-systems",
+    "title": "Projects",
+    "section": "Event and registration systems",
+    "text": "Event and registration systems\n\nProfessional project\nHow registration, payments, reconciliation and reporting fit together across a large university event portfolio. Focused on general practice, not confidential information."
+  },
+  {
+    "objectID": "projects.html#sec-data-governance",
+    "href": "projects.html#sec-data-governance",
+    "title": "Projects",
+    "section": "Data governance",
+    "text": "Data governance\n\nOngoing\nShared definitions, clear ownership and stewardship for reliable institutional data. Grounded in my work co-chairing the Student and Campus Life Data Stewardship Group at Cornell."
+  },
+  {
+    "objectID": "events.html#weddings",
+    "href": "events.html#weddings",
+    "title": "Events",
+    "section": "Weddings at Cornell",
+    "text": "Weddings at Cornell\n\nProgram design\nI built a wedding inquiry process with time slot selection, so couples can confirm the chapel and pay a deposit early.\nAs I told Cornellians, “for us it’s just another day at work,” but for couples it is one of the most important days of their lives.\n\nMore than $100,000 in new annual revenue.\n\nRead the story in Cornellians"
+  },
+  {
+    "objectID": "events.html#pride",
+    "href": "events.html#pride",
+    "title": "Events",
+    "section": "Argos Pride Party",
+    "text": "Argos Pride Party\n\nI got this party off the ground, including vendors. It became a recurring event; I am no longer involved."
+  },
+  {
+    "objectID": "events.html#flowers",
+    "href": "events.html#flowers",
+    "title": "Events",
+    "section": "Flowers After Hours",
+    "text": "Flowers After Hours\n\nBeverage and front of house lead for a Cornell Catering garden fundraiser, with cocktails built around Cornell Botanic Gardens ingredients."
+  },
+  {
+    "objectID": "events.html#olympiad",
+    "href": "events.html#olympiad",
+    "title": "Events",
+    "section": "Science Olympiad National Tournament",
+    "text": "Science Olympiad National Tournament\n\nDirected the keynote and awards ceremony for 5,000+ attendees."
+  },
+  {
+    "objectID": "events.html#dining",
+    "href": "events.html#dining",
+    "title": "Events",
+    "section": "University Dining Conference",
+    "text": "University Dining Conference\n\nA conference program spanning a teaching kitchen session, a panel discussion and a shared meal."
+  },
+  {
+    "objectID": "events.html#reunion",
+    "href": "events.html#reunion",
+    "title": "Events",
+    "section": "Cornell Law School Reunion",
+    "text": "Cornell Law School Reunion\n\nA travel themed reunion meal with passport programs at each seat."
+  },
+  {
+    "objectID": "events.html#cider",
+    "href": "events.html#cider",
+    "title": "Events",
+    "section": "Cider Pairing Dinner",
+    "text": "Cider Pairing Dinner\n\nA seasonal menu paired with local ciders."
+  },
+  {
+    "objectID": "events.html#career",
+    "href": "events.html#career",
+    "title": "Events",
+    "section": "University Career Fairs",
+    "text": "University Career Fairs\n\nEmployers and students meeting at scale."
+  },
+  {
+    "objectID": "events.html#grad",
+    "href": "events.html#grad",
+    "title": "Events",
+    "section": "Private Graduation Party",
+    "text": "Private Graduation Party\n\nDessert, bar and decor for a private celebration."
+  },
+  {
+    "objectID": "index.html#analytic-toolkit",
+    "href": "index.html#analytic-toolkit",
+    "title": "Max Mandeville",
+    "section": "Analytic toolkit",
+    "text": "Analytic toolkit\n\n\nCode\nPython (pandas, geopandas), JupyterLab, Quarto, Excel\n\n\nAnalysis\nData cleaning, exploratory and statistical analysis, geospatial work\n\n\nVisualization\nCharts, maps and policy communication\n\n\nSystems\nRegistration and payment workflows, project management, data governance"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Max Mandeville",
+    "section": "Selected work",
+    "text": "Selected work\n\n\nMinimum wage\nHow state and local wage floors respond to a federal $7.25.\n\n\nSenior nutrition funding\nWhether Tompkins County’s allocation accounts for isolation.\n\n\nEvents\nWeddings, fundraisers, parties and large programs."
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Max Mandeville",
+    "section": "Get in touch",
+    "text": "Get in touch\nEmail · LinkedIn · GitHub"
   }
 ]

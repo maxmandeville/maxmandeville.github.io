@@ -3,9 +3,6 @@ title: "Experience"
 description: "Higher education event operations, enterprise systems, and institutional leadership at Cornell University."
 ---
 
-::: {.section-label}
-01 / PROFESSIONAL EXPERIENCE
-:::
 
 # Operations, strategy, and institutional leadership.
 
@@ -13,7 +10,6 @@ My work focuses on the systems, people, and processes that make complex universi
 
 [Download my resume (PDF)](Mandeville_Resume_2026.pdf){.btn .btn-outline-primary}
 
-<hr>
 
 ## Cornell University
 
@@ -49,25 +45,18 @@ Earlier, as Event Manager with Cornell Catering (2014–2018), I managed event o
 
 **Platforms:** Cvent · Asana · StarRez · 25Live · Qualtrics · Workday
 
-<hr>
 
-::: {.section-label}
-02 / EDUCATION
-:::
 
 ## Cornell University
 
 **Master of Science, Data Science for Public Policy**  
-*Brooks School of Public Policy · In progress, expected Spring 2028*
+*Brooks School of Public Policy · In progress, expected Spring 2028*  
+Relevant coursework: Data Management and Programming (Python), Data Visualization, Statistics for Public Policy
 
 **Bachelor of Arts, Sociology**  
 *College of Arts & Sciences*
 
-<hr>
 
-::: {.section-label}
-03 / PROFESSIONAL AND COMMUNITY ENGAGEMENT
-:::
 
 ## Association of Collegiate Conference and Events Directors–International (ACCED-I)
 
@@ -75,12 +64,8 @@ Earlier, as Event Manager with Cornell Catering (2014–2018), I managed event o
 
 Contribute to professional engagement and regional leadership within the higher education conference and events community.
 
-Outside work, I serve as President of the Garrett Mandeville Dutch Reformed Cemetery Board and volunteer at Taste of the Finger Lakes.
+Outside work, I provide program support for PUBPOL 2700, Pathways to Purpose. I serve as President of the Garrett Mandeville Dutch Reformed Cemetery Board and volunteer at Taste of the Finger Lakes.
 
-<hr>
 
-::: {.section-label}
-04 / CONNECT
-:::
 
 [Email](mailto:max.mandeville@cornell.edu) · [LinkedIn](https://www.linkedin.com/in/maxmandeville/) · [GitHub](https://github.com/maxmandeville)

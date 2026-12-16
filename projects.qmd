@@ -2,219 +2,63 @@
 title: "Projects"
 ---
 
-<div class="section-label">
-01 / DATA & APPLIED RESEARCH
-</div>
+# Projects
 
-# Exploring data, institutions, and public policy.
+## Minimum wage {#sec-minimum-wage .project}
 
-A collection of academic and professional projects examining how data can help explain complex systems, inform policy, and improve institutional decision-making.
-
-<hr>
-
-<div class="section-label">02 / SELECTED PROJECTS</div>
-
-## 01 — Minimum Wage: Policy and Labor Market Analysis {#sec-minimum-wage}
-
-[COMPLETE]{.project-status}
-
-### Overview
-
-A data visualization portfolio examining whether state and local minimum wages rise to compensate for a stagnant federal minimum of $7.25, and whether they keep pace with inflation and the cost of essentials. The analysis covers 1990 to the present across all 50 states, with a locality zoom on California, Seattle, Chicago, and Denver, and draws on policy diffusion theory to explain how wage floors spread across jurisdictions.
-
-Developed as an advanced-track (5840) portfolio for a data visualization course, written for congressional committee staff (Senate HELP and House Education and Workforce).
-
-### Research questions
-
-- Have more states and localities set wage floors above the federal minimum over time, especially after 2009?
-- Does adoption of higher minimums cluster in space and time, as policy diffusion theory predicts?
-- Do state minimums above the federal floor hold their real (inflation-adjusted) value while the federal minimum erodes?
-- Where states set no minimum of their own, how exposed are workers, and where does federal action matter most?
-
-### Data and methodology
-
-- **Sources:** U.S. Department of Labor Wage and Hour Division minimum wage history, FRED, Bureau of Labor Statistics CPI and OEWS, and the UC Berkeley Labor Center local minimum wage inventory.
-- **Methods:** Data cleaning and harmonization in Python, CPI adjustment to real dollars, longitudinal state and locality comparisons, and a "bite" measure (minimum wage as a share of the state median wage, OEWS from 2001).
-- **Evaluation of reform designs:** Flat federal floors of \$15, \$17, \$20, and \$25 compared using OEWS-based counts of jobs raised.
-
-### Recommendation
-
-::: {.callout-note appearance="simple"}
-Phase the federal minimum wage up to \$17, then index it to wages.
+::: {.shot}
+![](images/minimum-wage.gif){fig-alt="Animated chart of minimum wage changes over time"}
 :::
 
-### Deliverables
+::: {.body}
+[Complete]{.tag}
 
-- Policy memo and slide deck (APA-cited)
-- Analysis notebook with 20+ visualizations, including a zoomable choropleth, nominal vs. real wage trends, and wage vs. cost-of-essentials comparisons
-- [Interactive data-story web page](https://example.com/replace-me): scroll-driven narrative with a state picker, policy-design switch, and hover details
-- [Code and README on GitHub](https://example.com/replace-me)
+Do state and local minimum wages make up for a federal floor stuck at \$7.25? I compared all 50 states from 1990 on, using Labor Department, BLS and FRED data in Python.
 
-<hr>
-
-## 02 — Older Americans Act: Senior Nutrition Funding {#sec-oaa-nutrition}
-
-[COMPLETE]{.project-status}
-
-### Overview
-
-A policy analysis of how Tompkins County's Office for the Aging allocates federal Older Americans Act Title III-C nutrition funding between congregate meal sites and home-delivered meals, and whether that allocation should be revised to better address social isolation among older adults.
-
-Developed for the MS in Data Science for Public Policy, the project culminates in a policy report addressed to New York State legislators (Sen. Lea Webb and Asm. Anna Kelles). It argues that action should not wait for federal OAA reauthorization.
-
-### Research questions
-
-- How is Title III-C funding currently split between congregate meals and home-delivered meals in Tompkins County?
-- What factors does the current allocation formula take into account?
-- Does the formula adequately reflect social isolation as a dimension of need?
-- How could the allocation be revised to better serve isolated older adults, and what can state and local officials do now, without waiting for reauthorization?
-
-### Data and methodology
-
-- **Policy research:** Review of Older Americans Act provisions, New York State and county program materials, and the allocation process in Tompkins County.
-- **Stakeholder analysis:** Fact sheet and power map identifying the actors and interests shaping senior nutrition funding, informed by input from local service providers.
-- **Theory:** Social Construction of Target Populations, with a sociological lens, applied to explain how older adults are framed in policy and how that shapes funding.
-
-### Recommendation
-
-::: {.callout-note appearance="simple"}
-Revise the local allocation formula to account for social isolation, and pursue this now rather than waiting for OAA reauthorization.
+::: {.result}
+Recommendation: phase the federal minimum up to \$17, then index it to wages.
+:::
 :::
 
-### Deliverables
+## Senior nutrition funding {#sec-oaa-nutrition .project}
 
-- Policy topic memo
-- Fact sheet and power map
-- Applied policy theory memo
-- Class presentation
-- Final policy report addressed to state legislators
+::: {.body}
+[Complete]{.tag}
 
-<hr>
+How should Tompkins County split Older Americans Act meal funding between group sites and home delivery? A policy report for New York State legislators.
 
-## 03 — The Enrollment Cliff: Financial Health in Higher Education {#sec-enrollment-cliff}
-
-[EXPLORATORY]{.project-status}
-
-### Overview
-
-An analysis of the "enrollment cliff" in U.S. higher education, focused on private nonprofit and for-profit institutions. The project asks how institutions' financial health relates to their enrollment trends and selectivity as the pool of traditional-age students shrinks.
-
-Developed as the final project for a data science course in public policy (PUBPOL 5799).
-
-### Research questions
-
-- How has enrollment changed across private nonprofit and for-profit institutions?
-- How does financial health, measured by Federal Student Aid Financial Responsibility Composite Scores, relate to enrollment change?
-- How do selectivity (acceptance rate) and Carnegie Classification differ across institutions with stronger and weaker financial scores?
-
-### Data and methodology
-
-- **Sources:** Integrated Postsecondary Education Data System (IPEDS) and Federal Student Aid Financial Responsibility Composite Scores.
-- **Joining:** IPEDS and composite score data linked through the OPEID–UNITID crosswalk.
-- **Selectivity variables:** Acceptance rate and Carnegie Classification.
-- **Tools:** Python, pandas, and JupyterLab, with data extraction, cleaning, joining, exploratory analysis, and visualization.
-
-### Deliverables
-
-- Joined institution-level dataset
-- Longitudinal enrollment visualizations
-- Exploratory analysis of financial health, enrollment, and selectivity
-
-<hr>
-
-## 04 — Event Management and Registration Systems at Cornell {#sec-event-systems}
-
-[PROFESSIONAL PROJECT]{.project-status}
-
-### Overview
-
-An applied examination of how enterprise event management systems support the operational and administrative needs of a large university.
-
-Drawing on professional experience at Cornell University, the project examines how event registration, payment processing, financial operations, reporting, and the wider institutional technology environment fit together.
-
-### Areas of exploration
-
-- How registration systems support complex event portfolios
-- The relationship between registration, payments, and financial reconciliation
-- Integration between event platforms and other institutional systems
-- The role of technology in improving operational consistency and service delivery
-- How event data can support budgeting, forecasting, and institutional reporting
-
-### Methodology
-
-The project takes an applied systems and operations perspective, considering workflows, data structures, platform capabilities, and institutional requirements.
-
-It focuses on generalizable practices and system design rather than confidential university information.
-
-### Deliverables
-
-- Enterprise systems case study
-- Event registration and payment workflow analysis
-- Process maps and systems architecture concepts
-- Reflections on enterprise technology implementation in higher education
-
-<hr>
-
-## 05 — Data Governance at Cornell {#sec-data-governance}
-
-[PROFESSIONAL / ONGOING]{.project-status}
-
-### Overview
-
-An applied look at institutional data governance in higher education, grounded in my work on data stewardship within Cornell's Student and Campus Life division, where I co-chair the Data Stewardship Group and serve on the Assessment Advisory Board.
-
-The project considers how institutions establish shared definitions, clarify data ownership, support stewardship, and build governance practices that make institutional data more reliable and useful.
-
-### Research questions
-
-- How do institutions establish consistent definitions for shared data?
-- What responsibilities should data stewards and business owners have?
-- How can data governance improve reporting and institutional decision-making?
-- What organizational structures connect operational data with institutional strategy?
-- How can well-governed data support business intelligence and emerging AI applications?
-
-### Areas of exploration
-
-- Data stewardship and accountability
-- Business glossaries and shared definitions
-- Institutional data ownership
-- Data quality and consistency
-- Reporting, business intelligence, and analytics
-- Data governance as a foundation for responsible AI
-
-### Deliverables
-
-- Institutional data governance framework
-- Business glossary and data stewardship concepts
-- Data governance process documentation
-- Applied case study on governance in higher education
-
-<hr>
-
-::: {.section-label}
-03 / TOOLS & METHODS
+::: {.result}
+Recommendation: add social isolation to the local allocation formula now.
+:::
 :::
 
-## Analytical toolkit
+## The enrollment cliff {#sec-enrollment-cliff .project}
 
-My work combines quantitative, technical, and applied institutional skills, developed through professional practice and graduate study in data science for public policy at Cornell.
+::: {.body}
+[Exploratory]{.tag}
 
-**Data and programming:** Python (pandas, geopandas), JupyterLab, Quarto, Excel
+How does financial health relate to enrollment and selectivity at private colleges? I joined IPEDS data to Federal Student Aid composite scores with pandas.
 
-**Analysis:** Data cleaning and integration, exploratory data analysis, statistical analysis, longitudinal comparisons, geospatial analysis
 
-**Visualization:** Data visualization, mapping, and analytical communication for policy and institutional audiences
-
-**Institutional systems:** Enterprise platforms, registration and payment workflows, project management, and operational reporting
-
-**Research:** Government datasets, policy analysis, institutional research, and data governance
-
-<hr>
-
-::: {.section-label}
-04 / CONNECT
 :::
 
-Interested in a project or a conversation about data, institutional operations, or public policy?
+## Event and registration systems {#sec-event-systems .project}
 
-[Email](mailto:max.mandeville@cornell.edu) · [LinkedIn](https://www.linkedin.com/in/maxmandeville/) · [GitHub](https://github.com/maxmandeville)
+::: {.body}
+[Professional project]{.tag}
+
+How registration, payments, reconciliation and reporting fit together across a large university event portfolio. Focused on general practice, not confidential information.
+
+
+:::
+
+## Data governance {#sec-data-governance .project}
+
+::: {.body}
+[Ongoing]{.tag}
+
+Shared definitions, clear ownership and stewardship for reliable institutional data. Grounded in my work co-chairing the Student and Campus Life Data Stewardship Group at Cornell.
+
+
+:::
+

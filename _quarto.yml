@@ -2,8 +2,15 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - robots.txt
+    - Mandeville_Resume_2026.pdf
 
 website:
+  site-url: https://maxmandeville.github.io
+  favicon: favicon.svg
+  open-graph: true
+  image: images/headshot.jpg
   title: "Max Mandeville"
   description: "Operations, Data, and Public Policy"
 
@@ -16,6 +23,8 @@ website:
         href: projects.qmd
       - text: "Experience"
         href: experience.qmd
+      - text: "Events"
+        href: events.qmd
     right:
       - icon: github
         href: https://github.com/maxmandeville
@@ -23,11 +32,13 @@ website:
         href: https://www.linkedin.com/in/maxmandeville/
 
   page-footer:
-    center: "© 2026 Max Mandeville"
+    left: "© 2026 Max Mandeville"
+    right: "[Privacy](privacy.qmd) | [Terms](terms.qmd)"
 
 format:
   html:
     theme: litera
+    page-layout: custom
     css: styles.css
     toc: false
     smooth-scroll: true
