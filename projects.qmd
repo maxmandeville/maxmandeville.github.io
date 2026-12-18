@@ -50,14 +50,24 @@ Handwritten recipe cards and clipped recipes, turned into a phone-friendly colle
 [View the code on GitHub](https://github.com/maxmandeville/cocktail-cards)
 :::
 
-## The enrollment cliff {#sec-enrollment-cliff .project}
+## Enrollment cliff and college finances {#sec-enrollment-cliff .project}
+
+::: {.shot}
+[![](images/enrollment-cliff.gif){fig-alt="Animated preview of the enrollment cliff data story showing charts of projected enrollment decline and college financial health scores"}](enrollment-cliff-story/index.html)
+:::
 
 ::: {.body}
-[Exploratory]{.tag}
+[Complete]{.tag}
 
 How does financial health relate to enrollment and selectivity at private colleges? I joined IPEDS data to Federal Student Aid composite scores with pandas.
 
+::: {.result}
+Finding: one sentence stating your main result, with a number if you have one.
+:::
 
+[Explore the interactive data story](enrollment-cliff-story/index.html){.btn}
+
+[View the code on GitHub](https://github.com/maxmandeville/enrollment-cliff)
 :::
 
 ## Event and registration systems {#sec-event-systems .project}

@@ -6,6 +6,7 @@ project:
     - robots.txt
     - Mandeville_Resume_2026.pdf
     - minimum-wage-story/index.html
+    - projects/enrollment-cliff/
 
 website:
   site-url: https://maxmandeville.github.io

@@ -52,8 +52,8 @@
     "objectID": "projects.html#sec-enrollment-cliff",
     "href": "projects.html#sec-enrollment-cliff",
     "title": "Projects",
-    "section": "The enrollment cliff",
-    "text": "The enrollment cliff\n\nExploratory\nHow does financial health relate to enrollment and selectivity at private colleges? I joined IPEDS data to Federal Student Aid composite scores with pandas."
+    "section": "Enrollment cliff and college finances",
+    "text": "Enrollment cliff and college finances\n\n\n\n\nComplete\nHow does financial health relate to enrollment and selectivity at private colleges? I joined IPEDS data to Federal Student Aid composite scores with pandas.\n\nFinding: one sentence stating your main result, with a number if you have one.\n\nExplore the interactive data story\nView the code on GitHub"
   },
   {
     "objectID": "projects.html#sec-event-systems",
