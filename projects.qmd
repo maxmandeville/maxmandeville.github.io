@@ -19,7 +19,7 @@ Do state and local minimum wages make up for a federal floor stuck at \$7.25? I 
 Recommendation: phase the federal minimum up to \$17, then index it to wages.
 :::
 
-[Explore the interactive data story](minimum-wage-story/index.html){.story-link}
+[Explore the interactive data story](minimum-wage-story/index.html){.btn}
 
 [View the code on GitHub](https://github.com/maxmandeville/minimum-wage)
 :::
