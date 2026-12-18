@@ -51,3 +51,20 @@ figcaption{font-size:.8rem}
 .photos p,.hero .photo p{max-width:none}
 footer.footer,.nav-footer{padding-left:clamp(28px,8vw,112px)!important;padding-right:clamp(28px,8vw,112px)!important}
 .project .phone{max-width:320px}
+/* Button-style link for the minimum wage data story (append to styles.css) */
+a.story-link {
+  display: inline-block;
+  padding: 0.6em 1.2em;
+  background: #222222;
+  color: #ffffff;
+  border: 1px solid #222222;
+  border-radius: 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+a.story-link:hover,
+a.story-link:focus-visible {
+  background: #ffffff;
+  color: #222222;
+  text-decoration: none;
+}

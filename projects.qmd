@@ -7,7 +7,7 @@ title: "Projects"
 ## Minimum wage {#sec-minimum-wage .project}
 
 ::: {.shot}
-![](images/minimum-wage.gif){fig-alt="Animated chart of minimum wage changes over time"}
+[![](images/minimum-wage.gif){fig-alt="Animated preview of the minimum wage data story: a title slide, then state maps stepping through the years 1990 to 2026"}](minimum-wage-story/index.html)
 :::
 
 ::: {.body}
@@ -18,6 +18,10 @@ Do state and local minimum wages make up for a federal floor stuck at \$7.25? I 
 ::: {.result}
 Recommendation: phase the federal minimum up to \$17, then index it to wages.
 :::
+
+[Explore the interactive data story](minimum-wage-story/index.html){.story-link}
+
+[View the code on GitHub](https://github.com/maxmandeville/minimum-wage)
 :::
 
 ## Senior nutrition funding {#sec-oaa-nutrition .project}
@@ -75,4 +79,3 @@ Shared definitions, clear ownership and stewardship for reliable institutional d
 
 
 :::
-

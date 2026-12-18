@@ -5,6 +5,7 @@ project:
   resources:
     - robots.txt
     - Mandeville_Resume_2026.pdf
+    - minimum-wage-story/index.html
 
 website:
   site-url: https://maxmandeville.github.io
